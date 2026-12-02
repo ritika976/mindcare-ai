@@ -1,0 +1,58 @@
+{
+  "last_verified": "2026-11-28",
+  "verification_status": "PROTOTYPE_VERIFIED",
+  "disclaimer": "CRITICAL NOTICE: These numbers are for India. Re-verify with official government portals before production or real-world deployment.",
+  "emergency_services": {
+    "national_emergency": {
+      "name": "National Emergency Number",
+      "number": "112",
+      "description": "All-in-one emergency response service (Police, Fire, Ambulance)",
+      "availability": "24x7",
+      "toll_free": true
+    },
+    "police": "100",
+    "ambulance": "108"
+  },
+  "mental_health_helplines": [
+    {
+      "name": "Tele-MANAS (Ministry of Health & Family Welfare)",
+      "number": "14416",
+      "alternate_number": "1800-891-4416",
+      "description": "Comprehensive 24/7 tele-mental health service of the Government of India in 20+ regional languages.",
+      "availability": "24x7",
+      "toll_free": true,
+      "website": "https://telemanas.mohfw.gov.in"
+    },
+    {
+      "name": "KIRAN Mental Health Helpline",
+      "number": "1800-599-0019",
+      "description": "Department of Empowerment of Persons with Disabilities 24/7 mental health rehabilitation helpline.",
+      "availability": "24x7",
+      "toll_free": true
+    },
+    {
+      "name": "Vandrevala Foundation for Mental Health",
+      "number": "+91 9999 666 555",
+      "description": "Professional counseling support via call and WhatsApp.",
+      "availability": "24x7",
+      "toll_free": false,
+      "website": "https://www.vandrevalafoundation.com"
+    },
+    {
+      "name": "AASRA",
+      "number": "+91 98204 66726",
+      "description": "Crisis intervention and suicide prevention helpline.",
+      "availability": "24x7",
+      "toll_free": false,
+      "website": "http://www.aasra.info"
+    },
+    {
+      "name": "iCALL (Tata Institute of Social Sciences)",
+      "number": "+91 91529 87821",
+      "description": "Psychosocial counseling service provided by trained professionals.",
+      "availability": "Monday to Saturday, 10:00 AM - 8:00 PM",
+      "toll_free": false,
+      "website": "https://icallhelpline.org"
+    }
+  ]
+}

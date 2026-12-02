@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Databases and user data
+*.db
+*.sqlite
+*.sqlite3
+
+# Private datasets
+data/raw/
+data/processed/
+
+# Temporary files
+*.log
+.DS_Store
+.vscode/
+
+# Git
+.git/

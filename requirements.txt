@@ -1,0 +1,31 @@
+# Core Backend & API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+sqlalchemy>=2.0.36
+httpx>=0.28.0
+
+# AI Orchestration & Vector Memory
+langgraph>=1.0.0
+langchain-core>=1.0.0
+chromadb>=1.0.0
+
+# Machine Learning & Data
+numpy>=2.1.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+joblib>=1.4.0
+datasets>=3.0.0
+matplotlib>=3.9.0
+seaborn>=0.13.0
+
+# Frontend
+streamlit>=1.40.0
+plotly>=5.23.0
+requests>=2.32.0
+
+# Testing & Utilities
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+python-dotenv>=1.0.1

@@ -1,0 +1,3 @@
+@echo off
+echo Starting MindCare AI Streamlit Frontend on http://localhost:8501 ...
+.venv\Scripts\streamlit.exe run frontend/app.py --server.port 8501 --server.headless true
